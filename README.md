@@ -22,7 +22,7 @@ src/
 ## 환경
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .venv --prompt lab-dl
+source .venv/bin/activate      # 프롬프트 앞에 (lab-dl) 이 붙습니다
 pip install -r requirements.txt
 ```
