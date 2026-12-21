@@ -1,7 +1,7 @@
 # dl-study
 
-Deep Learning Specialization(Course 1–5) 겨울방학 학습 저장소입니다. (2026.12 – 2027.02)
-일정과 진행 방식은 [docs/winter_plan_2026_최강.md](docs/winter_plan_2026_최강.md) 에 있습니다.
+Deep Learning Specialization(Course 1–5) 겨울방학 학습 저장소 (2026.12 – 2027.02)
+일정과 진행 방식은 [docs/winter_plan_2026_최강.md](docs/winter_plan_2026_최강.md)
 
 ## 진행 현황
 
