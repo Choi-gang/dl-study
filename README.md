@@ -22,7 +22,7 @@ src/
 ## 환경
 
 ```bash
-python3 -m venv .venv --prompt lab-dl
-source .venv/bin/activate      # 프롬프트 앞에 (lab-dl) 이 붙습니다
+conda create -n lab-dl python=3.12
+conda activate lab-dl          # 프롬프트 앞에 (lab-dl) 이 붙습니다
 pip install -r requirements.txt
 ```
