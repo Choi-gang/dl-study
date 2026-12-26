@@ -7,7 +7,7 @@ Deep Learning Specialization(Course 1–5) 겨울방학 학습 저장소 (2026.1
 
 | 주 | 기간 | 강의 | 요약 문서 | 과제 | 상태 |
 |---|---|---|---|---|---|
-| 1 | 12/21–12/27 | C1 W1–W2 | 01, 02 | 00-numpy-warmup, 01-logistic-regression | 진행 중 |
+| 1 | 12/21–12/27 | C1 W1–W2 | [01](notes/01-intro.md), [02](notes/02-logistic-regression.md) | [00-numpy-warmup](src/assignments/00-numpy-warmup/notes.md), [01-logistic-regression](src/assignments/01-logistic-regression/notes.md) | 완료 |
 
 ## 구조
 
