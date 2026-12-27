@@ -23,6 +23,6 @@ src/
 
 ```bash
 conda create -n lab-dl python=3.12
-conda activate lab-dl          # 프롬프트 앞에 (lab-dl) 이 붙습니다
+conda activate lab-dl          
 pip install -r requirements.txt
 ```
